@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fibonacci Series</title>
+</head>
+<body>
+    <script>
+        var n = parseInt(prompt("Enter the number of terms:"));
+        var a = 0, b = 1, next;
+
+        for(var i=1; i<=n; i++) {
+            document.write(a + ", ");
+            next = a + b;
+            a = b;
+            b = next;
+        }
+    </script>
+</body>
+</html>

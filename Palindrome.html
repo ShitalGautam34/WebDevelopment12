@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Palindrome</title>
+</head>
+<body>
+    <script>
+        var n = parseInt(prompt("Enter the number:"));
+        var rem, rev = 0, temp = n;
+        while(n != 0) {
+            rem = n % 10;
+            rev = rev * 10 + rem;
+            n = parseInt(n / 10);
+        }
+        if(temp == rev) {
+            document.write("The number is a palindrome.");
+        } else {
+            document.write("The number is not a palindrome.");
+        }
+        
+    </script>
+</body>
+</html>

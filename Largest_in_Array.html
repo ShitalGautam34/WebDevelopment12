@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Largest in Array</title>
+</head>
+<body>
+    <script>
+        var size = parseInt(prompt("Enter the size of the array:"));
+        var arr = [];
+
+        for(var i=0; i<size; i++) {
+            arr[i] = parseInt(prompt("Enter element " + (i+1)));
+        }
+
+        var largest = arr[0];
+        document.write("The array elements are: <br>");
+        for(var i=0; i<size; i++) {
+            document.write(arr[i] + "<br>");
+            if(arr[i] > largest) {
+                largest = arr[i];
+            }
+        }
+
+        document.write("The largest element is: " + largest);
+    </script>
+</body>
+</html>

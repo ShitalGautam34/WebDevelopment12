@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Input/Output</title>
+</head>
+<body>
+    <script>
+        var size = parseInt(prompt("Enter the size of the array:"));
+        var arr = [];
+
+        for(var i=0; i<size; i++) {
+            arr[i] = parseInt(prompt("Enter element " + (i+1)));
+        }
+
+        document.write("The array elements are: <br>");
+        for(var i=0; i<size; i++) {
+            document.write(arr[i] + "<br>");
+        }
+    </script>
+</body>
+</html>

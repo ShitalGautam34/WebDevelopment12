@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Time Conversion</title>
+</head>
+<body>
+    <script>
+        var t = parseInt(prompt("Enter the time(seconds):"));
+        var h = parseInt(t / 3600);
+        var m = parseInt((t % 3600) / 60);
+        var s = t % 60;
+        document.write("Time is " + h + " hours, " + m + " minutes, " + s + " seconds.");
+    </script>
+</body>
+</html>
